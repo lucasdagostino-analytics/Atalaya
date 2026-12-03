@@ -1,0 +1,3 @@
+# Solo para correr los controles de cifras (tests/test_cifras.py); la app no lo necesita
+-r requirements.txt
+pytest==9.2.0
