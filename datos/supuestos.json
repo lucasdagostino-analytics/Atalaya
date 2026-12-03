@@ -1,0 +1,56 @@
+{
+  "SUP": {
+    "cv": 0.25,
+    "k_walk": 2.0,
+    "PISO": 0.2,
+    "TOPE": {
+      "equilibrado": 0.7,
+      "prudente": 0.3
+    },
+    "D_REF": 0.25,
+    "DISUASION": 0.15,
+    "DESISTE": 0.05,
+    "U": 0.95
+  },
+  "ETIQUETA": {
+    "ADR": "VALIDADO",
+    "cv": "SUPUESTO",
+    "k_walk": "SUPUESTO",
+    "PISO": "SUPUESTO",
+    "TOPE": "SUPUESTO",
+    "D_REF": "SUPUESTO",
+    "DISUASION": "PROPOSITIVO",
+    "DESISTE": "PROPOSITIVO",
+    "U": "SUPUESTO"
+  },
+  "SENS": {
+    "cv": [
+      0.15,
+      0.25,
+      0.35
+    ],
+    "k_walk": [
+      1.5,
+      2.0,
+      3.0
+    ],
+    "PISO": [
+      0.1,
+      0.2,
+      0.3
+    ],
+    "DISUASION": [
+      0.0,
+      0.15,
+      0.3
+    ],
+    "DESISTE": [
+      0.0,
+      0.05,
+      0.1,
+      0.2,
+      0.3,
+      0.5
+    ]
+  }
+}
