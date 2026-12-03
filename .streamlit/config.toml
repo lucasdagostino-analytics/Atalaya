@@ -1,0 +1,25 @@
+[theme]
+base = "light"
+primaryColor = "#13294B"
+backgroundColor = "#FDFCF9"
+secondaryBackgroundColor = "#F3F6FA"
+textColor = "#2B3F63"
+borderColor = "#E3DED3"
+linkColor = "#2F6FB2"
+blueColor = "#2F6FB2"
+greenColor = "#2F7558"
+redColor = "#B4532A"
+orangeColor = "#B4532A"
+yellowColor = "#9A6A12"
+grayColor = "#66728A"
+font = "Segoe UI, system-ui, sans-serif"
+headingFont = "Segoe UI, system-ui, sans-serif"
+baseFontSize = 15
+baseRadius = "0.7rem"
+showWidgetBorder = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
